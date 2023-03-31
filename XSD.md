@@ -2,4 +2,4 @@
 | :-----------: | :------------- | :---- |
 | 4.0.0         | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS - 22.04 Jammy LTS |
 
-[XSD Downloads](https://www.codesynthesis.com/projects/xsd/)
+* [XSD Downloads](https://www.codesynthesis.com/projects/xsd/)
