@@ -13,3 +13,4 @@
 
 * [HDF5 Release Notes](https://portal.hdfgroup.org/display/HDF5/Release+Specific+Information)
 * [HDF5 Downloads](https://portal.hdfgroup.org/display/support/Download+HDF5)
+* [HDF5 Repository](https://github.com/HDFGroup/hdf5)
