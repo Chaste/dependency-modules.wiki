@@ -1,9 +1,9 @@
-**Supported Dependency Versions**
-* [Boost](https://github.com/Chaste/dependency-modules/wiki/_new#boost)
-* [HDF5](https://github.com/Chaste/dependency-modules/wiki/_new#hdf5)
-* [ParMETIS](https://github.com/Chaste/dependency-modules/wiki/_new#parmetis)
-* [PETSc](https://github.com/Chaste/dependency-modules/wiki/_new#petsc)
-* [SUNDIALS](https://github.com/Chaste/dependency-modules/wiki/_new#sundials)
-* [VTK](https://github.com/Chaste/dependency-modules/wiki/_new#vtk)
-* [Xerces](https://github.com/Chaste/dependency-modules/wiki/_new#xerces)
-* [XSD](https://github.com/Chaste/dependency-modules/wiki/_new#xsd)
+## Supported Dependency Versions
+* [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
+* [HDF5](https://github.com/Chaste/dependency-modules/wiki/HDF5)
+* [ParMETIS](https://github.com/Chaste/dependency-modules/wiki/ParMETIS)
+* [PETSc](https://github.com/Chaste/dependency-modules/wiki/PETSc)
+* [SUNDIALS](https://github.com/Chaste/dependency-modules/wiki/SUNDIALS)
+* [VTK](https://github.com/Chaste/dependency-modules/wiki/VTK)
+* [Xerces](https://github.com/Chaste/dependency-modules/wiki/Xerces)
+* [XSD](https://github.com/Chaste/dependency-modules/wiki/XSD)
