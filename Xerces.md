@@ -1,6 +1,6 @@
 | Xerces Version   | Support Status | Notes |
 | :--------------: | :------------- | :---  |
-| 3.2.2            | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS <br> [#3001](https://chaste.cs.ox.ac.uk/trac/ticket/3001) |
+| 3.2.2            | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS <br> [Support Xerces 3.2.2](https://chaste.cs.ox.ac.uk/trac/ticket/3001) |
 | 3.2.3            | 🟩 tested      | Available on Ubuntu 22.04 Jammy LTS |
 | 3.2.4            | 🟩 tested      |       |
 
