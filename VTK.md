@@ -1,5 +1,7 @@
 | VTK Version      | Support Status | Notes |
 | :--------------: | :------------- | :---- |
+| <= 6.1.x         | 🟥 not supported |       |
+| <= 6.2.x         | 🟪 retiring    |       |
 | 6.3.x            | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS |
 | 7.0.x            | 🟨 supported   |       |
 | 7.1.x            | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS - 22.04 Jammy LTS |
