@@ -9,4 +9,12 @@
 * [Xerces](https://github.com/Chaste/dependency-modules/wiki/Xerces)
 * [XSD](https://github.com/Chaste/dependency-modules/wiki/XSD)
 
-These pages succeed the legacy [Dependency Versions](https://chaste.cs.ox.ac.uk/trac/wiki/InstallGuides/DependencyVersions) trac page.
+|  Legend         | Description | 
+| :-------------- | :---------- | 
+| 🟩 tested       | These versions are regularly tested. We recommend using versions available on Ubuntu LTS. | 
+| 🟨 supported    | These have been tested at least once and are generally expected to work. |  
+| 🟪 retiring     | Support for these versions will be dropped in future releases. |
+| 🟦 future       | We do not yet support these versions, but plan to add support for them in the future. | 
+| 🟥 incompatible | These versions are not supported, usually because they are too old, have bugs, or lack something we need. | 
+
+The pages above succeed the legacy [Dependency Versions](https://chaste.cs.ox.ac.uk/trac/wiki/InstallGuides/DependencyVersions) trac page.
