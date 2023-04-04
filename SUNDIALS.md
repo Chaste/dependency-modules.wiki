@@ -1,7 +1,7 @@
 | SUNDIALS Version | Support Status | Notes          |
 | :--------------: | :------------- | :------------- |
 | <= 2.4.x         | 🟥 not supported |                |
-| <= 3.0.x         | 🟪 retiring    |                |
+| <= 3.0.x         | 🟪 sunsetting    |                |
 | 3.1.x            | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS |
 | 3.2.x            | 🟩 tested      |                |
 | 4.0.x            | 🟨 supported   |                |
