@@ -1,7 +1,7 @@
 | PETSc Version | Support Status | Notes |
 | :-----------: | :------------- | :---- |
 | <= 3.5.x      | 🟥 not supported |       |
-| <= 3.11.x     | 🟪 retiring |       |
+| <= 3.11.x     | 🟪 sunsetting |       |
 | 3.12.x        | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS |
 | 3.13.x        | 🟩 tested      | [Support for PETSc 3.13](https://chaste.cs.ox.ac.uk/trac/ticket/3029) |
 | 3.14.x        | 🟩 tested      | [Support for PETSc 3.14](https://chaste.cs.ox.ac.uk/trac/ticket/3047) |
