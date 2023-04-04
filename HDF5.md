@@ -1,7 +1,7 @@
 | HDF5 Version  | Support Status | Notes    |
 | :-----------: | :------------- |:-------- |
 | <= 1.8.15     | 🟥 not supported  |      |
-| <= 1.10.3     | 🟪 retiring  |      |
+| <= 1.10.3     | 🟪 sunsetting  |      |
 | 1.10.4        | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS <br>[Support HDF5 1.8.21, 1.10.3, 1.10.4, 1.10.5](https://chaste.cs.ox.ac.uk/trac/ticket/3003) |
 | 1.10.5        | 🟩 tested          | [Support HDF5 1.8.21, 1.10.3, 1.10.4, 1.10.5](https://chaste.cs.ox.ac.uk/trac/ticket/3003) |
 | 1.10.6        | 🟩 tested   |      |
