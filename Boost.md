@@ -1,11 +1,11 @@
 | Boost Version | Support Status | Notes          |
 | :-----------: | :------------- | :------------- |
 | <= 1.61.0     | 🟥 not supported |                |
-| 1.62.0        | 🟪 retiring    |                |
-| 1.63.0        | 🟪 retiring    |                |
-| 1.64.0        | 🟪 retiring    | [Support Boost 1.64 and 1.65](https://chaste.cs.ox.ac.uk/trac/ticket/2893) |
+| 1.62.0        | 🟪 sunsetting    |                |
+| 1.63.0        | 🟪 sunsetting    |                |
+| 1.64.0        | 🟪 sunsetting    | [Support Boost 1.64 and 1.65](https://chaste.cs.ox.ac.uk/trac/ticket/2893) |
 | 1.65.0        | 🟥 not supported | [Support Boost 1.64 and 1.65](https://chaste.cs.ox.ac.uk/trac/ticket/2893) |
-| 1.66.0        | 🟪 retiring    |                |
+| 1.66.0        | 🟪 sunsetting    |                |
 | 1.67.0        | 🟩 tested      | Available on Ubuntu 20.04 Focal LTS |
 | 1.68.0        | 🟨 supported   | [Support for boost 1.68](https://chaste.cs.ox.ac.uk/trac/ticket/2975) |
 | 1.69.0        | 🟩 tested      |                |
