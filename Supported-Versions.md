@@ -1,4 +1,4 @@
-**Supported Dependency Versions**
+**Dependencies**
 
 * [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
 * [HDF5](https://github.com/Chaste/dependency-modules/wiki/HDF5)
