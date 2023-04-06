@@ -1,0 +1,1 @@
+These pages succeed the legacy [Dependency Versions](https://chaste.cs.ox.ac.uk/trac/wiki/InstallGuides/DependencyVersions) trac page.
