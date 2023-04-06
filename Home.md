@@ -8,7 +8,3 @@
 * [VTK](https://github.com/Chaste/dependency-modules/wiki/VTK)
 * [Xerces](https://github.com/Chaste/dependency-modules/wiki/Xerces)
 * [XSD](https://github.com/Chaste/dependency-modules/wiki/XSD)
-
-___
-
-The pages above succeed the legacy [Dependency Versions](https://chaste.cs.ox.ac.uk/trac/wiki/InstallGuides/DependencyVersions) trac page.
