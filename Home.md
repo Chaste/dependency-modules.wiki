@@ -1,6 +1,7 @@
 ## Supported Dependency Versions
 
 * [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
+* [CMake](https://github.com/Chaste/dependency-modules/wiki/CMake)
 * [HDF5](https://github.com/Chaste/dependency-modules/wiki/HDF5)
 * [ParMETIS](https://github.com/Chaste/dependency-modules/wiki/ParMETIS)
 * [PETSc](https://github.com/Chaste/dependency-modules/wiki/PETSc)
