@@ -21,6 +21,7 @@
 | 1.79.0        | 🟦 future      |                 |
 | 1.80.0        | 🟦 future      |                 |
 | 1.81.0        | 🟦 future      |                 |
+| 1.82.0        | 🟦 future      |                 |
 
 * [Boost Release Notes](https://www.boost.org/users/history/)
 * [Boost Downloads](https://boostorg.jfrog.io/artifactory/main/release)
