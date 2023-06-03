@@ -8,6 +8,7 @@
 | 1.10.7        | 🟩 tested   | Available on Ubuntu 22.04 Jammy LTS |
 | 1.10.8        | 🟩 tested   |      |
 | 1.10.9        | 🟦 future   |      |
+| 1.10.10       | 🟦 future   |      |
 | 1.12.0        | 🟦 future  | [HDF5 1.12 support](https://chaste.cs.ox.ac.uk/trac/ticket/3063) |
 | 1.12.1        | 🟦 future  |      |
 | 1.12.2        | 🟦 future  |      |
