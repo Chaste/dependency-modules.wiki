@@ -1,7 +1,7 @@
-## Supported Dependency Versions
+## Supported versions of Chaste dependencies
 
+### Libraries
 * [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
-* [CMake](https://github.com/Chaste/dependency-modules/wiki/CMake)
 * [HDF5](https://github.com/Chaste/dependency-modules/wiki/HDF5)
 * [ParMETIS](https://github.com/Chaste/dependency-modules/wiki/ParMETIS)
 * [PETSc](https://github.com/Chaste/dependency-modules/wiki/PETSc)
@@ -9,3 +9,12 @@
 * [VTK](https://github.com/Chaste/dependency-modules/wiki/VTK)
 * [Xerces](https://github.com/Chaste/dependency-modules/wiki/Xerces)
 * [XSD](https://github.com/Chaste/dependency-modules/wiki/XSD)
+
+### Compilers
+* [Clang](https://github.com/Chaste/dependency-modules/wiki/Clang)
+* [GCC](https://github.com/Chaste/dependency-modules/wiki/GCC)
+* [Intel](https://github.com/Chaste/dependency-modules/wiki/Intel)
+
+### Build systems
+* [CMake](https://github.com/Chaste/dependency-modules/wiki/CMake)
+
