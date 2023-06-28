@@ -1,6 +1,6 @@
 | Clang Version | Support Status | Notes          |
 | :-----------: | :------------- | :------------- |
-| < 3.x         | 🟥 not supported |                |
+| < 4.x         | 🟥 not supported |                |
 | 4.x - 5.x     | 🟪 sunsetting    |                |
 | 6.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
 | 7.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
