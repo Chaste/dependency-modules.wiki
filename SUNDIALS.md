@@ -25,3 +25,4 @@
 * [SUNDIALS Release Notes](https://computing.llnl.gov/projects/sundials/release-history)
 * [SUNDIALS Downloads](https://computing.llnl.gov/projects/sundials/sundials-software)
 * [SUNDIALS Repository](https://github.com/LLNL/sundials)
+* [Ubuntu Packages](https://packages.ubuntu.com)
