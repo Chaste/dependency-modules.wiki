@@ -1,15 +1,7 @@
 | Clang Version | Support Status | Notes          |
 | :-----------: | :------------- | :------------- |
 | < 3.3         | 🟥 not supported |                |
-| 3.3           | 🟨 works    |                |
-| 3.4           | 🟨 works    |                |
-| 3.5           | 🟨 works    |                |
-| 3.6           | 🟨 works    |                |
-| 3.7           | 🟨 works    |                |
-| 3.8           | 🟨 works    |                |
-| 3.9           | 🟨 works    |                |
-| 4.0           | 🟨 works    |                |
-| 5.0           | 🟨 works    |                |
+| 3.3 - 5.0     | 🟪 sunsetting    |                |
 | 6.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
 | 7.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
 | 7.1           | 🟨 works    |                |
