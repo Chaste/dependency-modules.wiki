@@ -10,17 +10,17 @@
 | 3.9           | 🟨 works    |                |
 | 4.0           | 🟨 works    |                |
 | 5.0           | 🟨 works    |                |
-| 6.0           | 🟨 works    |                |
-| 7.0           | 🟨 works    |                |
+| 6.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 7.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
 | 7.1           | 🟨 works    |                |
-| 8.0           | 🟨 works    |                |
-| 9.0           | 🟨 works    |                |
-| 10.0          | 🟨 works    |                |
-| 11.0          | 🟨 works    |                |
-| 11.1          | 🟨 works    |                |
-| 12.0          | 🟩 tested   |                |
-| 13.0          | 🟨 works    |                |
-| 14.0          | 🟩 tested   |                |
+| 8.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 9.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 10.0          | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 11.0          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
+| 11.1          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
+| 12.0          | 🟩 tested   | Available on Ubuntu 20.04 Focal LTS - 22.04 Jammy LTS |
+| 13.0          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
+| 14.0          | 🟩 tested   | Available on Ubuntu 22.04 Jammy LTS |
 | 15.0          | 🟦 future   |                |
 | 16.0          | 🟦 future   |                |
 
