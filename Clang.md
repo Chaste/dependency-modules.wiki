@@ -1,20 +1,18 @@
 | Clang Version | Support Status | Notes          |
 | :-----------: | :------------- | :------------- |
-| < 3.3         | 🟥 not supported |                |
-| 3.3 - 5.0     | 🟪 sunsetting    |                |
-| 6.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
-| 7.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
-| 7.1           | 🟨 works    |                |
-| 8.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
-| 9.0           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
-| 10.0          | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
-| 11.0          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
-| 11.1          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
-| 12.0          | 🟩 tested   | Available on Ubuntu 20.04 Focal LTS - 22.04 Jammy LTS |
-| 13.0          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
-| 14.0          | 🟩 tested   | Available on Ubuntu 22.04 Jammy LTS |
-| 15.0          | 🟦 future   |                |
-| 16.0          | 🟦 future   |                |
+| < 3.x         | 🟥 not supported |                |
+| 4.x - 5.x     | 🟪 sunsetting    |                |
+| 6.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 7.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 8.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 9.x           | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 10.x          | 🟨 works    | Available on Ubuntu 20.04 Focal LTS |
+| 11.x          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
+| 12.x          | 🟩 tested   | Available on Ubuntu 20.04 Focal LTS - 22.04 Jammy LTS |
+| 13.x          | 🟨 works    | Available on Ubuntu 22.04 Jammy LTS |
+| 14.x          | 🟩 tested   | Available on Ubuntu 22.04 Jammy LTS |
+| 15.x          | 🟦 future   |                |
+| 16.x          | 🟦 future   |                |
 
 * [Clang Releases](https://releases.llvm.org/download.html)
 * [Ubuntu Packages](https://packages.ubuntu.com)
