@@ -14,3 +14,4 @@
 * [PETSc Docs](https://petsc.org/release/)
 * [PETSc Downloads](https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/)
 * [PETSc Repository](https://gitlab.com/petsc/petsc)
+* [Ubuntu Packages](https://packages.ubuntu.com)
