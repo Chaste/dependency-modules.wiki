@@ -24,5 +24,5 @@
 | 15.0          | 🟦 future   |                |
 | 16.0          | 🟦 future   |                |
 
-* [Clang Downloads](https://releases.llvm.org/download.html)
+* [Clang Releases](https://releases.llvm.org/download.html)
 * [Ubuntu Packages](https://packages.ubuntu.com)
