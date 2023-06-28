@@ -9,3 +9,4 @@
 * [Xerces Release Notes](https://xerces.apache.org/xerces-c/releases_archive.html)
 * [Xerces Downloads](https://archive.apache.org/dist/xerces/c/)
 * [Xerces Repository](https://gitbox.apache.org/repos/asf?p=xerces-c.git)
+* [Ubuntu Packages](https://packages.ubuntu.com)
