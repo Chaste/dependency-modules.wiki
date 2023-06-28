@@ -13,7 +13,7 @@
 ### Compilers
 * [Clang](https://github.com/Chaste/dependency-modules/wiki/Clang)
 * [GCC](https://github.com/Chaste/dependency-modules/wiki/GCC)
-* [Intel](https://github.com/Chaste/dependency-modules/wiki/Intel)
+* [Intel oneAPI](https://github.com/Chaste/dependency-modules/wiki/Intel-oneAPI)
 
 ### Build systems
 * [CMake](https://github.com/Chaste/dependency-modules/wiki/CMake)
