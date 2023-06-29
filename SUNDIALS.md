@@ -15,7 +15,7 @@
 | 5.6.x            | 🟨 works   |                |
 | 5.7.x            | 🟨 works   |                |
 | 5.8.x            | 🟩 tested      | Available on Ubuntu 22.04 Jammy LTS |
-| 6.0.x            | 🟩 tested      | [Cvode / SUNDIALS 6.0 Support](https://chaste.cs.ox.ac.uk/trac/ticket/3084) |
+| 6.0.x            | 🟩 tested      | API change: compulsory `SUNContext` object <br>[Cvode / SUNDIALS 6.0 Support](https://chaste.cs.ox.ac.uk/trac/ticket/3084)  |
 | 6.1.x            | 🟦 future      |                |
 | 6.2.x            | 🟦 future      |                |
 | 6.3.x            | 🟦 future      |                |
