@@ -13,6 +13,14 @@
 | 9.2.x            | 🟦 future      |   |
 
 * [VTK Downloads](https://vtk.org/download/)
-* VTK API Changes: [VTK 6 to 7](https://vtk.org/Wiki/VTK/API_Changes_6_3_0_to_7_0_0); [VTK 7 to 8](https://vtk.org/Wiki/VTK/API_Changes_7_1_0_to_8_0_0); [VTK 8 to 9](https://vtk.org/Wiki/VTK/API_Changes_8_2_0_to_9_0_0)
 * [VTK Repository](https://gitlab.kitware.com/vtk/vtk)
+* VTK API Changes:
+  * [6.2.0 to 6.3.0](https://vtk.org/Wiki/VTK/API_Changes_6_2_0_to_6_3_0)
+  * [6.3.0 to 7.0.0](https://vtk.org/Wiki/VTK/API_Changes_6_3_0_to_7_0_0)
+  * [7.0.0 to 7.1.0](https://vtk.org/Wiki/VTK/API_Changes_7_0_0_to_7_1_0)
+  * [7.0.0 to 7.1.1](https://vtk.org/Wiki/VTK/API_Changes_7_0_0_to_7_1_1)
+  * [7.1.0 to 8.0.0](https://vtk.org/Wiki/VTK/API_Changes_7_1_0_to_8_0_0)
+  * [8.0.1 to 8.1.0](https://vtk.org/Wiki/VTK/API_Changes_8_0_1_to_8_1_0)
+  * [8.1.1 to 8.2.0](https://vtk.org/Wiki/VTK/API_Changes_8_1_1_to_8_2_0)
+  * [8.2.0 to 9.0.0](https://vtk.org/Wiki/VTK/API_Changes_8_2_0_to_9_0_0)
 * [Ubuntu Packages](https://packages.ubuntu.com)
