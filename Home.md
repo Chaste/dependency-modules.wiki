@@ -11,6 +11,9 @@
 * [XSD](https://github.com/Chaste/dependency-modules/wiki/XSD)
 
 ### Compilers
+
+All C++17-capable versions of GCC, Clang and Intel should compile Chaste with no problems.
+
 * [Clang](https://github.com/Chaste/dependency-modules/wiki/Clang)
 * [GCC](https://github.com/Chaste/dependency-modules/wiki/GCC)
 * [Intel oneAPI](https://github.com/Chaste/dependency-modules/wiki/Intel-oneAPI)
