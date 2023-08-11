@@ -21,6 +21,7 @@
 | 6.3.x            | 🟦 future      |                |
 | 6.4.x            | 🟦 future      |                |
 | 6.5.x            | 🟦 future      |                |
+| 6.6.x            | 🟦 future      |                |
 
 * [SUNDIALS Release Notes](https://computing.llnl.gov/projects/sundials/release-history)
 * [SUNDIALS Downloads](https://computing.llnl.gov/projects/sundials/sundials-software)
