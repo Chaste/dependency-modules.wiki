@@ -10,7 +10,7 @@
 | 8.2.x            | 🟩 tested      | [Support VTK 8.2](https://chaste.cs.ox.ac.uk/trac/ticket/3002) |
 | 9.0.x            | 🟩 tested      | [Support VTK 9.x](https://github.com/Chaste/Chaste/issues/36)  |
 | 9.1.x            | 🟩 tested      | Available on Ubuntu 22.04 Jammy LTS <br> [Support VTK 9.x](https://github.com/Chaste/Chaste/issues/36) |
-| 9.2.x            | 🟨 works       | [Support VTK 9.x](https://github.com/Chaste/Chaste/issues/36)  |
+| 9.2.x            | 🟩 tested      | [Support VTK 9.x](https://github.com/Chaste/Chaste/issues/36)  |
 
 * [VTK Downloads](https://vtk.org/download/)
 * [VTK Repository](https://gitlab.kitware.com/vtk/vtk)
