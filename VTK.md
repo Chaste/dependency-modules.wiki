@@ -14,6 +14,7 @@
 
 * [VTK Downloads](https://vtk.org/download/)
 * [VTK Repository](https://gitlab.kitware.com/vtk/vtk)
+* [VTK Release Notes](https://gitlab.kitware.com/vtk/vtk/-/tree/master/Documentation/release)
 * VTK API Changes:
   * [6.2.0 to 6.3.0](https://vtk.org/Wiki/VTK/API_Changes_6_2_0_to_6_3_0)
   * [6.3.0 to 7.0.0](https://vtk.org/Wiki/VTK/API_Changes_6_3_0_to_7_0_0)
