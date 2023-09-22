@@ -9,9 +9,9 @@
 | 1.10.8        | 🟩 tested   |      |
 | 1.10.9        | 🟦 future   |      |
 | 1.10.10       | 🟦 future   |      |
-| 1.12.0        | 🟦 future  | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
-| 1.12.1        | 🟦 future  | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
-| 1.12.2        | 🟦 future  | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
+| 1.12.0        | 🟨 works    | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
+| 1.12.1        | 🟨 works    | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
+| 1.12.2        | 🟩 tested   | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
 | 1.14.0        | 🟦 future  |      |
 | 1.14.1        | 🟦 future  |      |
 
