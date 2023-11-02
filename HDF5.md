@@ -19,3 +19,6 @@
 * [HDF5 Downloads](https://portal.hdfgroup.org/display/support/Download+HDF5)
 * [HDF5 Repository](https://github.com/HDFGroup/hdf5)
 * [Ubuntu Packages](https://packages.ubuntu.com)
+
+## Notes
+Odd minor releases are release candidates.
