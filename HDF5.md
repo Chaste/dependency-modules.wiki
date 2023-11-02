@@ -21,4 +21,4 @@
 * [Ubuntu Packages](https://packages.ubuntu.com)
 
 ## Notes
-Odd minor releases are release candidates. See [HDF5 library release version numbers](https://docs.hdfgroup.org/archive/support/HDF5/doc/TechNotes/Version.html).
+Odd minor versions are unstable release candidates. See [HDF5 library release version numbers](https://docs.hdfgroup.org/archive/support/HDF5/doc/TechNotes/Version.html).
