@@ -15,8 +15,8 @@
 | 1.14.0        | 🟦 future  |      |
 | 1.14.1        | 🟦 future  |      |
 
-* [HDF5 Release Notes](https://portal.hdfgroup.org/display/HDF5/Release+Specific+Information)
-* [HDF5 Downloads](https://portal.hdfgroup.org/display/support/Download+HDF5)
+* [HDF5 Release Notes](https://docs.hdfgroup.org)
+* [HDF5 Downloads](https://www.hdfgroup.org/downloads/hdf5/)
 * [HDF5 Repository](https://github.com/HDFGroup/hdf5)
 * [Ubuntu Packages](https://packages.ubuntu.com)
 
