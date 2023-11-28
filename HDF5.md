@@ -9,11 +9,15 @@
 | 1.10.8        | 🟩 tested   |      |
 | 1.10.9        | 🟦 future   |      |
 | 1.10.10       | 🟦 future   |      |
+| 1.10.11       | 🟦 future   |      |
 | 1.12.0        | 🟨 works    | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
 | 1.12.1        | 🟨 works    | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
 | 1.12.2        | 🟩 tested   | [HDF5 1.12 support](https://github.com/Chaste/Chaste/issues/163) |
+| 1.12.3        | 🟦 future   |  |
 | 1.14.0        | 🟦 future  |      |
 | 1.14.1        | 🟦 future  |      |
+| 1.14.2        | 🟦 future  |      |
+| 1.14.3        | 🟦 future  |      |
 
 * [HDF5 Release Notes](https://docs.hdfgroup.org)
 * [HDF5 Downloads](https://www.hdfgroup.org/downloads/hdf5/)
