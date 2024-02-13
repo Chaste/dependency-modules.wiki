@@ -1,5 +1,8 @@
 ## Supported versions of Chaste dependencies
 
+### Note
+These pages are moving to https://chaste.github.io/docs/installguides/dependency-versions/
+
 ### Libraries
 * [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
 * [HDF5](https://github.com/Chaste/dependency-modules/wiki/HDF5)
