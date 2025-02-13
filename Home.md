@@ -1,5 +1,7 @@
 > [!NOTE]  
-> These pages have moved to https://chaste.github.io/docs/installguides/dependency-versions/
+> This wiki is out of date; for up-to-date information see:
+> * **Portability Testing Guide**: [developer_wiki/wiki/Portability-Testing-Guide](https://github.com/Chaste/developer_wiki/wiki/Portability-Testing-Guide)
+> * **Dependency Versions**: [chaste.github.io/docs/installguides/dependency-versions/](https://chaste.github.io/docs/installguides/dependency-versions/)
 
 ## Supported versions of Chaste dependencies
 
