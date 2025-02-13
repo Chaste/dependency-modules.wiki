@@ -1,7 +1,7 @@
-## Supported versions of Chaste dependencies
+> [!NOTE]  
+> These pages have moved to https://chaste.github.io/docs/installguides/dependency-versions/
 
-### Note
-These pages have moved to https://chaste.github.io/docs/installguides/dependency-versions/
+## Supported versions of Chaste dependencies
 
 ### Libraries
 * [Boost](https://github.com/Chaste/dependency-modules/wiki/Boost)
